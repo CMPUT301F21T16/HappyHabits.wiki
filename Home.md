@@ -9,5 +9,5 @@ Welcome to the HappyHabits wiki!
 |Anuj.p|asmangat|
 |Coolman|apradeep|
 # Meeting Minutes
-* Team
+# Project Milestons
 
