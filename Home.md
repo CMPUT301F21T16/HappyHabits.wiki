@@ -8,6 +8,6 @@ Welcome to the HappyHabits wiki!
 |Katia Z|weijia4|
 |Anuj.p|asmangat|
 |Coolman|apradeep|
-# Team
+# Meeting Minutes
 * Team
 
