@@ -10,4 +10,5 @@ Welcome to the HappyHabits wiki!
 |Coolman|apradeep|
 # Meeting Minutes
 # Project Milestons
+* [Team](https://github.com/CMPUT301F21T16/HappyHabits/blob/main/doc/team.txt)
 
