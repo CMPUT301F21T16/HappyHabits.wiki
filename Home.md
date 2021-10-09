@@ -12,4 +12,5 @@ Welcome to the HappyHabits wiki!
 # Project Milestones
 * Part 1
   * [Team](https://github.com/CMPUT301F21T16/HappyHabits/blob/main/doc/team.txt)
+# Misc
 
