@@ -16,7 +16,6 @@ CRC Cards, Mock-up review, Story Points -- 2021/10/13
   * [Team](https://github.com/CMPUT301F21T16/HappyHabits/blob/main/doc/team.txt)
 * Part 2
   * [CRC Cards](https://github.com/CMPUT301F21T16/HappyHabits/wiki/Part-2---CRC-Cards)
-  * [Mockup (Enter presentation mode to see flow)](https://www.figma.com/file/oSIJgI6PRc5FSW6s4Z3vmZ/Main-Screen)
+  * [Mockup](https://github.com/CMPUT301F21T16/HappyHabits/wiki/Part-2---Mockup)
   * [UML](https://github.com/CMPUT301F21T16/HappyHabits/wiki/UML-Diagram)
-# Misc
   
